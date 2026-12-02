@@ -13,9 +13,10 @@ draughts against the house ladder through the env at `MAKEFUN_ENV_URL`:
 iterative-deepening negamax with principal-variation search and
 late-move reductions to a fixed node budget (lean in the opening,
 deep in the endgame, with a trial-wide node governor), transposition
-table, killer + history move ordering, capture quiescence, and an
-evaluation built on material (man 100, king 175), piece-square
-tables and an endgame trade term. Deterministic: fixed node counts,
+table, TT-move + history move ordering, capture quiescence, and a
+Texel-tuned evaluation built on material (man 100, king 183),
+piece-square tables, mobility and an endgame trade term, plus an
+exact tablebase for positions with at most three pieces. Deterministic: fixed node counts,
 no clock, no unseeded randomness — every replay plays the same moves.
 
 Run: `MAKEFUN_ENV_URL=http://localhost:8080 python3 -P -s main.py`
